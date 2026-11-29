@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:35:40.985612+00:00",
+  "updated_at": "2026-11-29T07:25:00.628660+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1850,7 +1850,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-11-28"
+      "source_updated_at": "2026-11-29"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2170,7 +2170,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-11-28"
+      "source_updated_at": "2026-11-29"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2357,7 +2357,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-28"
+      "source_updated_at": "2026-11-29"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -4981,7 +4981,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-28"
+      "source_updated_at": "2026-11-29"
     },
     "FINV": {
       "ticker": "FINV",
@@ -8442,7 +8442,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-28"
+      "source_updated_at": "2026-11-29"
     },
     "BRK-B": {
       "ticker": "BRK-B",
