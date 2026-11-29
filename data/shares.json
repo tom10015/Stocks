@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:09:07.999179+00:00",
+  "updated_at": "2026-11-29T20:31:07.716346+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2449,7 +2449,7 @@
     },
     "CRSH": {
       "ticker": "CRSH",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-09-04",
@@ -2477,9 +2477,9 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "T": {
       "ticker": "T",
@@ -6532,7 +6532,7 @@
     },
     "NVDY": {
       "ticker": "NVDY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-10-21",
@@ -6668,13 +6668,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "YMAX": {
       "ticker": "YMAX",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 48225000,
@@ -6783,13 +6783,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "ULTY": {
       "ticker": "ULTY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-10-20",
@@ -6943,13 +6943,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "CONY": {
       "ticker": "CONY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 19857457,
@@ -7040,13 +7040,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "AIYY": {
       "ticker": "AIYY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 6212473,
@@ -7074,9 +7074,9 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "F": {
       "ticker": "F",
@@ -11174,7 +11174,7 @@
     },
     "MSTY": {
       "ticker": "MSTY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-10-22",
@@ -11247,13 +11247,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "TSLY": {
       "ticker": "TSLY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-10-20",
@@ -11371,9 +11371,9 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-11-27"
+      "source_updated_at": "2026-11-29"
     },
     "O": {
       "ticker": "O",
