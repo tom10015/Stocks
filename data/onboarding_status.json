@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T19:09:06.727237+00:00",
+  "checked_at": "2026-11-30T01:36:11.254784+00:00",
   "results": {
     "ASST": {
       "checked_at": "2026-10-28T16:44:24.494715+00:00",
@@ -50,13 +50,13 @@
       "note": "SEC concept unavailable: SEC reader returned an error page; trying companyfacts. "
     },
     "FINV": {
-      "checked_at": "2026-11-28T21:15:58.107251+00:00",
+      "checked_at": "2026-11-30T01:36:11.254784+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "HTTPError: HTTP Error 401: Unauthorized"
     },
     "HYDB": {
-      "checked_at": "2026-11-28T21:15:58.107251+00:00",
+      "checked_at": "2026-11-30T01:36:11.254784+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: HTTP Error 401: Unauthorized; No verified historical fund share series is available from configured providers."
@@ -104,13 +104,13 @@
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
     },
     "UTF": {
-      "checked_at": "2026-11-28T21:15:58.107251+00:00",
+      "checked_at": "2026-11-30T01:36:11.254784+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "HTTPError: HTTP Error 401: Unauthorized"
     },
     "XOVR": {
-      "checked_at": "2026-11-28T21:15:58.107251+00:00",
+      "checked_at": "2026-11-30T01:36:11.254784+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
