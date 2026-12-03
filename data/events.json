@@ -1,25 +1,11 @@
 {
-  "updated_at": "2026-12-02T08:12:09.237833+00:00",
+  "updated_at": "2026-12-03T12:49:44.685590+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-16",
-  "source_requests_successful": 66,
+  "coverage_end": "2027-01-17",
+  "source_requests_successful": 64,
   "source_requests_failed": 0,
-  "note": "66 source queries successful; 0 unavailable. Dates are source-reported and may change.",
+  "note": "64 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
-    {
-      "ticker": "NVDA",
-      "date": "2026-12-02",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.25 \u00b7 pay 12/23/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/nvda/dividend-history"
-    },
-    {
-      "ticker": "STRC",
-      "date": "2026-12-02",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.03 \u00b7 pay 12/03/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "STRC",
       "date": "2026-12-03",
