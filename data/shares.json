@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:49:36.893924+00:00",
+  "updated_at": "2026-12-04T07:56:21.344847+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1872,12 +1872,21 @@
           "source": "Official fund issuer",
           "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-04",
+          "checked_at": "2026-12-04",
+          "shares": 787250000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2210,16 +2219,25 @@
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-04",
+          "checked_at": "2026-12-04",
+          "shares": 362300000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2418,7 +2436,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-03"
     },
@@ -2551,7 +2569,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "T": {
       "ticker": "T",
@@ -5058,11 +5076,20 @@
           "source": "Official fund issuer",
           "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-04",
+          "checked_at": "2026-12-04",
+          "shares": 2200000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6769,7 +6796,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -6898,11 +6925,20 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-02",
+          "checked_at": "2026-12-04",
+          "shares": 42775000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7076,11 +7112,20 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-02",
+          "checked_at": "2026-12-04",
+          "shares": 24227464,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7177,7 +7222,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7211,7 +7256,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "F": {
       "ticker": "F",
@@ -8586,7 +8631,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11398,11 +11443,20 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/msty/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-02",
+          "checked_at": "2026-12-04",
+          "shares": 74169959,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/msty/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -11535,7 +11589,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-03"
+      "source_updated_at": "2026-12-04"
     },
     "O": {
       "ticker": "O",
