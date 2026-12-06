@@ -1,13 +1,14 @@
 {
-  "checked_at": "2026-11-29T13:44:13.634738+00:00",
+  "checked_at": "2026-12-06T13:53:56.819142+00:00",
   "results": {
     "BND": {
       "status": "no supported historical provider; retain actual future observations",
       "history_points": 1
     },
     "CLM": {
-      "status": "source unavailable",
-      "reason": "HTTP Error 401: Unauthorized"
+      "status": "no matching, explicitly dated disclosure found",
+      "history_points": 1,
+      "next_offset": 7
     },
     "COIW": {
       "status": "no supported historical provider; retain actual future observations",
@@ -18,12 +19,13 @@
       "history_points": 1
     },
     "ECC": {
-      "status": "source unavailable",
-      "reason": "HTTP Error 401: Unauthorized"
+      "status": "no matching, explicitly dated disclosure found",
+      "history_points": 1,
+      "next_offset": 7
     },
     "FINV": {
-      "status": "source unavailable",
-      "reason": "HTTP Error 401: Unauthorized"
+      "status": "no new XBRL observations",
+      "history_points": 1
     },
     "HYDB": {
       "status": "no supported historical provider; retain actual future observations",
@@ -50,8 +52,9 @@
       "history_points": 1
     },
     "UTF": {
-      "status": "source unavailable",
-      "reason": "HTTP Error 401: Unauthorized"
+      "status": "no matching, explicitly dated disclosure found",
+      "history_points": 1,
+      "next_offset": 7
     },
     "XOVR": {
       "status": "no supported historical provider; retain actual future observations",
