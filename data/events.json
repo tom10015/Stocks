@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T18:53:40.441752+00:00",
+  "updated_at": "2026-12-06T18:50:07.476246+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-19",
-  "source_requests_successful": 64,
+  "coverage_end": "2027-01-20",
+  "source_requests_successful": 66,
   "source_requests_failed": 0,
-  "note": "64 source queries successful; 0 unavailable. Dates are source-reported and may change.",
+  "note": "66 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
     {
       "ticker": "STRC",
