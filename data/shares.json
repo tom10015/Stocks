@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:52:48.620186+00:00",
+  "updated_at": "2026-12-07T08:04:14.003161+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1895,7 +1895,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2251,7 +2251,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2474,7 +2474,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2605,7 +2605,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "T": {
       "ticker": "T",
@@ -5125,7 +5125,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6832,7 +6832,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -6974,7 +6974,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7170,7 +7170,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7267,7 +7267,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7301,7 +7301,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "F": {
       "ticker": "F",
@@ -8685,7 +8685,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11510,7 +11510,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -11643,7 +11643,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-06"
+      "source_updated_at": "2026-12-07"
     },
     "O": {
       "ticker": "O",
