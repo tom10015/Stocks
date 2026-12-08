@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T02:55:14.193932+00:00",
+  "checked_at": "2026-12-08T14:12:10.903072+00:00",
   "results": {
     "ASST": {
       "checked_at": "2026-10-28T16:44:24.494715+00:00",
@@ -50,13 +50,13 @@
       "note": "HTTPError: HTTP Error 401: Unauthorized"
     },
     "FINV": {
-      "checked_at": "2026-12-06T21:27:43.981940+00:00",
+      "checked_at": "2026-12-08T14:12:10.903072+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "SEC concept unavailable: SEC reader returned an error page; trying companyfacts. "
     },
     "HYDB": {
-      "checked_at": "2026-12-06T21:27:43.981940+00:00",
+      "checked_at": "2026-12-08T14:12:10.903072+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
@@ -74,19 +74,19 @@
       "note": "No verified historical fund share series is available from configured providers."
     },
     "ORCU": {
-      "checked_at": "2026-12-06T21:27:43.981940+00:00",
+      "checked_at": "2026-12-08T14:12:10.903072+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
     },
     "QQQA": {
-      "checked_at": "2026-12-06T21:27:43.981940+00:00",
+      "checked_at": "2026-12-08T14:12:10.903072+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
     },
     "SCHD": {
-      "checked_at": "2026-12-06T21:27:43.981940+00:00",
+      "checked_at": "2026-12-08T14:12:10.903072+00:00",
       "points_added": 0,
       "history_points": 1,
       "note": "Fund snapshot: No explicitly published shares outstanding found; No verified historical fund share series is available from configured providers."
