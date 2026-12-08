@@ -1,18 +1,11 @@
 {
-  "updated_at": "2026-12-07T23:59:04.124717+00:00",
+  "updated_at": "2026-12-08T22:02:00.292351+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-21",
+  "coverage_end": "2027-01-22",
   "source_requests_successful": 68,
   "source_requests_failed": 0,
   "note": "68 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
-    {
-      "ticker": "STRC",
-      "date": "2026-12-07",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.03 \u00b7 pay 12/08/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "STRC",
       "date": "2026-12-08",
@@ -73,7 +66,7 @@
       "ticker": "NKE",
       "date": "2026-12-17",
       "type": "earnings",
-      "details": "Reported earnings date \u00b7 time-after-hours \u00b7 EPS estimate $0.34",
+      "details": "Reported earnings date \u00b7 time-after-hours \u00b7 EPS estimate $0.36",
       "source_url": "https://www.nasdaq.com/market-activity/earnings"
     },
     {
