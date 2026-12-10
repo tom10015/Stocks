@@ -1,25 +1,11 @@
 {
-  "updated_at": "2026-12-08T22:02:00.292351+00:00",
+  "updated_at": "2026-12-10T01:03:53.327296+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-22",
-  "source_requests_successful": 68,
+  "coverage_end": "2027-01-24",
+  "source_requests_successful": 64,
   "source_requests_failed": 0,
-  "note": "68 source queries successful; 0 unavailable. Dates are source-reported and may change.",
+  "note": "64 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
-    {
-      "ticker": "STRC",
-      "date": "2026-12-08",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.03 \u00b7 pay 12/09/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
-    {
-      "ticker": "STRC",
-      "date": "2026-12-09",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.04 \u00b7 pay 12/10/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "STRC",
       "date": "2026-12-10",
