@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T12:39:43.557753+00:00",
+  "updated_at": "2026-12-10T03:00:17.916304+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -674,6 +674,14 @@
           "form": "10-Q",
           "accession": "0001045810-26-000075",
           "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/"
+        },
+        {
+          "date": "2026-12-07",
+          "filed": "2026-12-09",
+          "shares": 24000000000,
+          "form": "10-Q",
+          "accession": "0001045810-26-000101",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/"
         }
       ],
       "yoy_pct": null,
@@ -1913,7 +1921,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2278,7 +2286,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2506,11 +2514,20 @@
           "source": "Official fund issuer",
           "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-10",
+          "checked_at": "2026-12-10",
+          "shares": 314752500,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
+          "date_is_check_only": true
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2641,7 +2658,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "T": {
       "ticker": "T",
@@ -5170,7 +5187,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6886,7 +6903,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7028,7 +7045,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7233,7 +7250,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7339,7 +7356,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7373,7 +7390,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "F": {
       "ticker": "F",
@@ -8766,7 +8783,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11609,7 +11626,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -11747,11 +11764,20 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-08",
+          "checked_at": "2026-12-10",
+          "shares": 27979965,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-09"
+      "source_updated_at": "2026-12-10"
     },
     "O": {
       "ticker": "O",
