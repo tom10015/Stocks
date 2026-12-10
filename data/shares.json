@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:54:33.051976+00:00",
+  "updated_at": "2026-12-10T22:38:14.075153+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2281,6 +2281,15 @@
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-10",
+          "checked_at": "2026-12-10",
+          "shares": 362900000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
@@ -2290,7 +2299,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2525,7 +2534,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-10"
     },
@@ -5183,6 +5192,15 @@
           "source": "Official fund issuer",
           "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-10",
+          "checked_at": "2026-12-10",
+          "shares": 2850000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -7246,6 +7264,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-09",
+          "checked_at": "2026-12-10",
+          "shares": 24352464,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -8775,6 +8802,15 @@
           "date": "2026-12-07",
           "checked_at": "2026-12-08",
           "shares": 298300000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-09",
+          "checked_at": "2026-12-10",
+          "shares": 299190000,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
@@ -11618,6 +11654,15 @@
           "date": "2026-12-04",
           "checked_at": "2026-12-08",
           "shares": 74344959,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/msty/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-09",
+          "checked_at": "2026-12-10",
+          "shares": 74494959,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/msty/",
