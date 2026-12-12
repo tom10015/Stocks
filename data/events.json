@@ -1,18 +1,11 @@
 {
-  "updated_at": "2026-12-11T03:45:53.771025+00:00",
+  "updated_at": "2026-12-12T03:40:02.428571+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-25",
+  "coverage_end": "2027-01-26",
   "source_requests_successful": 64,
   "source_requests_failed": 0,
   "note": "64 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
-    {
-      "ticker": "STRC",
-      "date": "2026-12-11",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.1 \u00b7 pay 12/14/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "ORCL",
       "date": "2026-12-14",
@@ -117,6 +110,13 @@
       "type": "dividend",
       "details": "Reported ex-dividend date \u00b7 0.42 \u00b7 pay 1/20/2027",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/csco/dividend-history"
+    },
+    {
+      "ticker": "BA",
+      "date": "2027-01-26",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-not-supplied \u00b7 EPS estimate ($0.47)",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
     }
   ]
 }
