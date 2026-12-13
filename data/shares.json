@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:52:42.096037+00:00",
+  "updated_at": "2026-12-13T04:24:24.505369+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1930,7 +1930,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-12"
+      "source_updated_at": "2026-12-13"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2313,7 +2313,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-12"
+      "source_updated_at": "2026-12-13"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2563,7 +2563,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-12"
+      "source_updated_at": "2026-12-13"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2655,7 +2655,7 @@
     },
     "CRSH": {
       "ticker": "CRSH",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "date": "2026-09-04",
@@ -2692,7 +2692,7 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
@@ -5237,11 +5237,20 @@
           "source": "Official fund issuer",
           "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-13",
+          "checked_at": "2026-12-13",
+          "shares": 2820000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-12"
+      "source_updated_at": "2026-12-13"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6792,7 +6801,7 @@
     },
     "NVDY": {
       "ticker": "NVDY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "date": "2026-10-21",
@@ -6955,13 +6964,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
     "YMAX": {
       "ticker": "YMAX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 48225000,
@@ -7097,13 +7106,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
     "ULTY": {
       "ticker": "ULTY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "date": "2026-10-20",
@@ -7311,13 +7320,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
     "CONY": {
       "ticker": "CONY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 19857457,
@@ -7417,13 +7426,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
     "AIYY": {
       "ticker": "AIYY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 6212473,
@@ -7451,7 +7460,7 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
@@ -8860,11 +8869,20 @@
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-11",
+          "checked_at": "2026-12-13",
+          "shares": 301910000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-12"
+      "source_updated_at": "2026-12-13"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11596,7 +11614,7 @@
     },
     "MSTY": {
       "ticker": "MSTY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "date": "2026-10-22",
@@ -11714,13 +11732,13 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
     "TSLY": {
       "ticker": "TSLY",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "date": "2026-10-20",
@@ -11874,7 +11892,7 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-12"
     },
