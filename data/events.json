@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T02:13:14.744632+00:00",
+  "updated_at": "2026-12-14T02:08:25.864116+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-27",
-  "source_requests_successful": 66,
+  "coverage_end": "2027-01-28",
+  "source_requests_successful": 68,
   "source_requests_failed": 0,
-  "note": "66 source queries successful; 0 unavailable. Dates are source-reported and may change.",
+  "note": "68 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
     {
       "ticker": "ORCL",
@@ -130,6 +130,34 @@
       "date": "2027-01-27",
       "type": "earnings",
       "details": "Reported earnings date \u00b7 time-pre-market \u00b7 EPS estimate $0.53",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
+    },
+    {
+      "ticker": "AA",
+      "date": "2027-01-28",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-not-supplied \u00b7 EPS estimate $1.52",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
+    },
+    {
+      "ticker": "GE",
+      "date": "2027-01-28",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-not-supplied \u00b7 EPS estimate $2.03",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
+    },
+    {
+      "ticker": "INTC",
+      "date": "2027-01-28",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-not-supplied \u00b7 EPS estimate $0.15",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
+    },
+    {
+      "ticker": "NOK",
+      "date": "2027-01-28",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-pre-market \u00b7 EPS estimate $0.17",
       "source_url": "https://www.nasdaq.com/market-activity/earnings"
     }
   ]
