@@ -1,25 +1,11 @@
 {
-  "updated_at": "2026-12-14T02:08:25.864116+00:00",
+  "updated_at": "2026-12-15T07:53:56.739330+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-01-28",
+  "coverage_end": "2027-01-29",
   "source_requests_successful": 68,
   "source_requests_failed": 0,
   "note": "68 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
-    {
-      "ticker": "ORCL",
-      "date": "2026-12-14",
-      "type": "earnings",
-      "details": "Reported earnings date \u00b7 time-after-hours \u00b7 EPS estimate $1.56",
-      "source_url": "https://www.nasdaq.com/market-activity/earnings"
-    },
-    {
-      "ticker": "STRC",
-      "date": "2026-12-14",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.03 \u00b7 pay 12/15/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "STRC",
       "date": "2026-12-15",
@@ -158,6 +144,13 @@
       "date": "2027-01-28",
       "type": "earnings",
       "details": "Reported earnings date \u00b7 time-pre-market \u00b7 EPS estimate $0.17",
+      "source_url": "https://www.nasdaq.com/market-activity/earnings"
+    },
+    {
+      "ticker": "SOFI",
+      "date": "2027-01-29",
+      "type": "earnings",
+      "details": "Reported earnings date \u00b7 time-not-supplied \u00b7 EPS estimate $0.20",
       "source_url": "https://www.nasdaq.com/market-activity/earnings"
     }
   ]
