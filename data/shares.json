@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:20:57.338353+00:00",
+  "updated_at": "2026-12-15T13:56:06.923961+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1930,7 +1930,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2308,12 +2308,21 @@
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-15",
+          "checked_at": "2026-12-15",
+          "shares": 360900000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2559,11 +2568,20 @@
           "source": "Official fund issuer",
           "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-15",
+          "checked_at": "2026-12-15",
+          "shares": 316802500,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
+          "date_is_check_only": true
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2694,7 +2712,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "T": {
       "ticker": "T",
@@ -5246,11 +5264,20 @@
           "source": "Official fund issuer",
           "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-15",
+          "checked_at": "2026-12-15",
+          "shares": 2840000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6966,7 +6993,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7113,11 +7140,20 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-11",
+          "checked_at": "2026-12-15",
+          "shares": 42300000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7331,7 +7367,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7437,7 +7473,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7471,7 +7507,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "F": {
       "ticker": "F",
@@ -8887,11 +8923,20 @@
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-14",
+          "checked_at": "2026-12-15",
+          "shares": 302510000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11743,7 +11788,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -11912,7 +11957,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-14"
+      "source_updated_at": "2026-12-15"
     },
     "O": {
       "ticker": "O",
