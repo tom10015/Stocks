@@ -1,11 +1,18 @@
 {
-  "updated_at": "2026-12-16T04:50:33.893352+00:00",
+  "updated_at": "2026-12-16T20:00:19.276503+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
   "coverage_end": "2027-01-30",
   "source_requests_successful": 66,
   "source_requests_failed": 0,
   "note": "66 source queries successful; 0 unavailable. Dates are source-reported and may change.",
   "events": [
+    {
+      "ticker": "QQQI",
+      "date": "2026-12-16",
+      "type": "dividend",
+      "details": "Reported ex-dividend date \u00b7 0.5566 \u00b7 pay 12/18/2026",
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/qqqi/dividend-history"
+    },
     {
       "ticker": "STRC",
       "date": "2026-12-16",
@@ -108,7 +115,7 @@
       "ticker": "T",
       "date": "2027-01-27",
       "type": "earnings",
-      "details": "Reported earnings date \u00b7 time-pre-market \u00b7 EPS estimate $0.53",
+      "details": "Reported earnings date \u00b7 time-pre-market \u00b7 EPS estimate $0.54",
       "source_url": "https://www.nasdaq.com/market-activity/earnings"
     },
     {
