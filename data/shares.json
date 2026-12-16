@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:13:38.282690+00:00",
+  "updated_at": "2026-12-16T08:33:25.002554+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1925,12 +1925,21 @@
           "source": "Official fund issuer",
           "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-16",
+          "checked_at": "2026-12-16",
+          "shares": 785950000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2322,7 +2331,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2581,7 +2590,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2712,7 +2721,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "T": {
       "ticker": "T",
@@ -4556,6 +4565,14 @@
           "form": "10-Q",
           "accession": "0001193125-26-389274",
           "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/"
+        },
+        {
+          "date": "2026-12-10",
+          "filed": "2026-12-15",
+          "shares": 3139447000,
+          "form": "10-Q",
+          "accession": "0001193125-26-497485",
+          "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/"
         }
       ],
       "yoy_pct": null,
@@ -5277,7 +5294,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6993,7 +7010,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7153,7 +7170,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7367,7 +7384,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7473,7 +7490,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7507,7 +7524,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "F": {
       "ticker": "F",
@@ -8936,7 +8953,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11788,7 +11805,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -11957,7 +11974,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-15"
+      "source_updated_at": "2026-12-16"
     },
     "O": {
       "ticker": "O",
