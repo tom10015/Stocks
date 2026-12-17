@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:29:07.506930+00:00",
+  "updated_at": "2026-12-17T05:50:20.310821+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1939,7 +1939,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2331,7 +2331,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2586,11 +2586,20 @@
           "source": "Official fund issuer",
           "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-17",
+          "shares": 316602500,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
+          "date_is_check_only": true
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2721,7 +2730,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "T": {
       "ticker": "T",
@@ -3803,7 +3812,7 @@
       "ticker": "SOFI",
       "name": "Sofi Technologies, Inc.",
       "cik": "0001818874",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2021-07-27",
@@ -5303,7 +5312,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "FINV": {
       "ticker": "FINV",
@@ -5327,7 +5336,7 @@
       "ticker": "SOUN",
       "name": "Soundhound Ai, Inc.",
       "cik": "0001840856",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2021-07-20",
@@ -5457,7 +5466,7 @@
           "url": "https://www.cefconnect.com/fund/CRF"
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "Website returned a bot challenge",
       "name": "Cornerstone Total Return Fund Inc",
       "type": "fund",
       "source_updated_at": "2026-10-28"
@@ -5474,7 +5483,7 @@
           "url": "https://www.cefconnect.com/fund/CLM"
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "Website returned a bot challenge",
       "name": "Cornerstone Strategic Investment Fund, Inc.",
       "type": "fund"
     },
@@ -5482,7 +5491,7 @@
       "ticker": "ENB",
       "name": "Enbridge Inc",
       "cik": "0000895728",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2012-12-31",
@@ -6526,7 +6535,7 @@
       "ticker": "TSLX",
       "name": "Sixth Street Specialty Lending, Inc.",
       "cik": "0001508655",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2022-11-01",
@@ -7019,7 +7028,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7179,7 +7188,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7402,7 +7411,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7517,7 +7526,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7551,7 +7560,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "F": {
       "ticker": "F",
@@ -7631,7 +7640,7 @@
       "ticker": "ET",
       "name": "Energy Transfer Lp",
       "cik": "0001276187",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2010-08-03",
@@ -8169,7 +8178,7 @@
       "ticker": "MO",
       "name": "Altria Group, Inc.",
       "cik": "0000764180",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-07-20",
@@ -8989,13 +8998,13 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "BRK-B": {
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway Inc",
       "cik": "0001067983",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-10-29",
@@ -9335,7 +9344,7 @@
       "ticker": "GE",
       "name": "General Electric Co",
       "cik": "0000040545",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-06-30",
@@ -9905,7 +9914,7 @@
       "ticker": "HD",
       "name": "Home Depot, Inc.",
       "cik": "0000354950",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-08-28",
@@ -10629,7 +10638,7 @@
       "ticker": "SBUX",
       "name": "Starbucks Corp",
       "cik": "0000829224",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-06-28",
@@ -11199,7 +11208,7 @@
       "ticker": "CLSK",
       "name": "Cleanspark, Inc.",
       "cik": "0000827876",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2011-06-29",
@@ -11841,7 +11850,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -12019,13 +12028,13 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-16"
+      "source_updated_at": "2026-12-17"
     },
     "O": {
       "ticker": "O",
       "name": "Realty Income Corp",
       "cik": "0000726728",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2010-06-30",
@@ -12563,7 +12572,7 @@
       "ticker": "MAIN",
       "name": "Main Street Capital Corp",
       "cik": "0001396440",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2022-08-04",
@@ -12717,7 +12726,7 @@
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "cik": "0000320193",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-06-27",
@@ -13287,7 +13296,7 @@
       "ticker": "BA",
       "name": "Boeing Co",
       "cik": "0000012927",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-06-30",
@@ -13857,7 +13866,7 @@
       "ticker": "AMZN",
       "name": "Amazon Com Inc",
       "cik": "0001018724",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-07-17",
@@ -14427,7 +14436,7 @@
       "ticker": "CSCO",
       "name": "Cisco Systems, Inc.",
       "cik": "0000858877",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2009-11-12",
@@ -14989,7 +14998,7 @@
       "ticker": "NOK",
       "name": "Nokia Corp",
       "cik": "0000924613",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2017-12-31",
@@ -15071,7 +15080,7 @@
       "ticker": "AA",
       "name": "Alcoa Corp",
       "cik": "0001675149",
-      "status": "stale",
+      "status": "ok",
       "history": [
         {
           "date": "2016-11-25",
