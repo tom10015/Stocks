@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:51:44.518426+00:00",
+  "updated_at": "2026-12-18T21:59:12.011882+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2344,7 +2344,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2615,7 +2615,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-18"
     },
