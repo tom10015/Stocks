@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:32:19.352418+00:00",
+  "updated_at": "2026-12-18T12:42:37.629873+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2326,6 +2326,15 @@
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-18",
+          "checked_at": "2026-12-18",
+          "shares": 359700000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
@@ -2335,7 +2344,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 307902500,
@@ -2595,11 +2604,20 @@
           "source": "Official fund issuer",
           "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-18",
+          "checked_at": "2026-12-18",
+          "shares": 317202500,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
+          "date_is_check_only": true
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-17"
+      "source_updated_at": "2026-12-18"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -7051,6 +7069,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/nvdy/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-16",
+          "checked_at": "2026-12-18",
+          "shares": 106350000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/nvdy/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -7434,6 +7461,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-16",
+          "checked_at": "2026-12-18",
+          "shares": 24077464,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ulty/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -7579,6 +7615,15 @@
           "date": "2026-11-17",
           "checked_at": "2026-11-19",
           "shares": 4437473,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/aiyy/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-16",
+          "checked_at": "2026-12-18",
+          "shares": 4387473,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/aiyy/",
@@ -9017,6 +9062,15 @@
           "date": "2026-12-15",
           "checked_at": "2026-12-16",
           "shares": 303040000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-18",
+          "shares": 304050000,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
