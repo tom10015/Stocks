@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:53:49.342357+00:00",
+  "updated_at": "2026-12-19T12:01:36.937379+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2331,6 +2331,15 @@
           "date": "2026-12-18",
           "checked_at": "2026-12-18",
           "shares": 359700000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-19",
+          "checked_at": "2026-12-19",
+          "shares": 364700000,
           "form": "Fund snapshot",
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
@@ -9071,6 +9080,15 @@
           "date": "2026-12-17",
           "checked_at": "2026-12-18",
           "shares": 304050000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-18",
+          "checked_at": "2026-12-19",
+          "shares": 304440000,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
