@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T19:28:00.187116+00:00",
+  "checked_at": "2026-12-20T10:22:55.119171+00:00",
   "results": {
     "BND": {
       "status": "no supported historical provider; retain actual future observations",
@@ -8,7 +8,7 @@
     "CLM": {
       "status": "no matching, explicitly dated disclosure found",
       "history_points": 1,
-      "next_offset": 14
+      "next_offset": 21
     },
     "COIW": {
       "status": "no supported historical provider; retain actual future observations",
@@ -21,7 +21,7 @@
     "ECC": {
       "status": "no matching, explicitly dated disclosure found",
       "history_points": 1,
-      "next_offset": 14
+      "next_offset": 21
     },
     "FINV": {
       "status": "no new XBRL observations",
@@ -54,7 +54,7 @@
     "UTF": {
       "status": "no matching, explicitly dated disclosure found",
       "history_points": 1,
-      "next_offset": 14
+      "next_offset": 21
     },
     "XOVR": {
       "status": "no supported historical provider; retain actual future observations",
