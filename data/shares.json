@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T08:45:21.724417+00:00",
+  "updated_at": "2026-12-21T15:13:10.950894+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2353,7 +2353,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2633,7 +2633,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-21"
     },
@@ -7096,6 +7096,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/nvdy/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-21",
+          "shares": 106700000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/nvdy/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -7642,6 +7651,15 @@
           "date": "2026-12-16",
           "checked_at": "2026-12-18",
           "shares": 4387473,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/aiyy/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-21",
+          "shares": 4087473,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/aiyy/",
@@ -11963,6 +11981,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/msty/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-21",
+          "shares": 74394959,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/msty/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -12146,6 +12173,15 @@
           "date": "2026-12-15",
           "checked_at": "2026-12-17",
           "shares": 27929965,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-17",
+          "checked_at": "2026-12-21",
+          "shares": 27879965,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
