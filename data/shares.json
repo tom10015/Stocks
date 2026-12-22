@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T18:53:40.143431+00:00",
+  "updated_at": "2026-12-22T00:33:52.728813+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1939,7 +1939,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2349,7 +2349,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "GDX": {
       "ticker": "GDX",
@@ -2775,7 +2775,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "T": {
       "ticker": "T",
@@ -5362,11 +5362,20 @@
           "source": "Official fund issuer",
           "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-22",
+          "checked_at": "2026-12-22",
+          "shares": 2700000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://leverageshares.com/us/etfs/leverage-shares-2x-long-avgo-daily-etf",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "FINV": {
       "ticker": "FINV",
@@ -7109,7 +7118,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7269,7 +7278,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7501,7 +7510,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7616,7 +7625,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7668,7 +7677,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "F": {
       "ticker": "F",
@@ -9124,7 +9133,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -11994,7 +12003,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -12190,7 +12199,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "O": {
       "ticker": "O",
