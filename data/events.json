@@ -1,18 +1,11 @@
 {
-  "updated_at": "2026-12-21T19:54:39.959679+00:00",
+  "updated_at": "2026-12-22T17:38:45.735148+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-02-04",
+  "coverage_end": "2027-02-05",
   "source_requests_successful": 0,
   "source_requests_failed": 68,
   "note": "0 source queries successful; 68 unavailable. Last known events retained; verify dates with issuers.",
   "events": [
-    {
-      "ticker": "STRC",
-      "date": "2026-12-21",
-      "type": "dividend",
-      "details": "Reported ex-dividend date \u00b7 0.03 \u00b7 pay 12/22/2026",
-      "source_url": "https://www.nasdaq.com/market-activity/stocks/strc/dividend-history"
-    },
     {
       "ticker": "STRC",
       "date": "2026-12-22",
