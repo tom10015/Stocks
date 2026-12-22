@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:26:17.393261+00:00",
+  "updated_at": "2026-12-22T23:05:07.393912+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2362,7 +2362,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 307902500,
@@ -2640,11 +2640,20 @@
           "source": "Official fund issuer",
           "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-22",
+          "checked_at": "2026-12-22",
+          "shares": 318802500,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.vaneck.com/us/en/investments/gold-miners-etf-gdx/",
+          "date_is_check_only": true
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-21"
+      "source_updated_at": "2026-12-22"
     },
     "CRWV": {
       "ticker": "CRWV",
