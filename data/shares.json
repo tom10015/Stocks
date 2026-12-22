@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:54:19.223556+00:00",
+  "updated_at": "2026-12-22T13:59:27.454109+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2340,6 +2340,15 @@
           "date": "2026-12-19",
           "checked_at": "2026-12-19",
           "shares": 364700000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-22",
+          "checked_at": "2026-12-22",
+          "shares": 364200000,
           "form": "Fund snapshot",
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
@@ -7274,6 +7283,15 @@
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
           "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-18",
+          "checked_at": "2026-12-22",
+          "shares": 42000000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/ymax/",
+          "date_is_check_only": false
         }
       ],
       "reason": "",
@@ -9125,6 +9143,15 @@
           "date": "2026-12-18",
           "checked_at": "2026-12-19",
           "shares": 304440000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-21",
+          "checked_at": "2026-12-22",
+          "shares": 303880000,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
@@ -12191,6 +12218,15 @@
           "date": "2026-12-17",
           "checked_at": "2026-12-21",
           "shares": 27879965,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-18",
+          "checked_at": "2026-12-22",
+          "shares": 27829965,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
