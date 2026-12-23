@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:31:48.194187+00:00",
+  "updated_at": "2026-12-23T22:57:03.533339+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -4086,7 +4086,7 @@
           "url": "https://stockanalysis.com/etf/xovr/"
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "HTTP Error 422: Unprocessable Entity",
       "type": "fund"
     },
     "ORCL": {
