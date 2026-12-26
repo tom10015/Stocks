@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:50:11.825294+00:00",
+  "updated_at": "2026-12-26T13:00:06.647171+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -2380,7 +2380,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 307902500,
@@ -2678,9 +2678,9 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-24"
+      "source_updated_at": "2026-12-26"
     },
     "CRWV": {
       "ticker": "CRWV",
