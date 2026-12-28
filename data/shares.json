@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:54:21.188263+00:00",
+  "updated_at": "2026-12-28T22:27:26.766472+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1943,6 +1943,15 @@
           "source": "Official fund issuer",
           "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-28",
+          "checked_at": "2026-12-28",
+          "shares": 784800000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
@@ -2380,7 +2389,7 @@
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2678,7 +2687,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2026-12-28"
     },
@@ -4113,7 +4122,7 @@
           "url": "https://stockanalysis.com/etf/xovr/"
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "HTTP Error 422: Unprocessable Entity",
       "type": "fund"
     },
     "ORCL": {
