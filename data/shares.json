@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:19:23.465325+00:00",
+  "updated_at": "2026-12-29T07:03:48.355503+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1957,7 +1957,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2380,16 +2380,25 @@
           "source": "Official fund issuer",
           "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
           "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-29",
+          "checked_at": "2026-12-29",
+          "shares": 363700000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ssga.com/us/en/individual/etfs/spdr-gold-shares-gld",
+          "date_is_check_only": true
         }
       ],
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "shares": 307902500,
@@ -2687,9 +2696,9 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "No explicitly published shares outstanding found",
+      "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "CRWV": {
       "ticker": "CRWV",
@@ -2838,7 +2847,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "T": {
       "ticker": "T",
@@ -4122,7 +4131,7 @@
           "url": "https://stockanalysis.com/etf/xovr/"
         }
       ],
-      "reason": "HTTP Error 422: Unprocessable Entity",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund"
     },
     "ORCL": {
@@ -5465,7 +5474,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "FINV": {
       "ticker": "FINV",
@@ -7226,7 +7235,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7395,7 +7404,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7636,7 +7645,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7760,7 +7769,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7812,7 +7821,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "F": {
       "ticker": "F",
@@ -9304,7 +9313,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -12183,7 +12192,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -12406,7 +12415,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2026-12-28"
+      "source_updated_at": "2026-12-29"
     },
     "O": {
       "ticker": "O",
