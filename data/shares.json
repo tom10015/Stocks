@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:53:02.638490+00:00",
+  "updated_at": "2026-12-29T19:57:43.809646+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -9305,6 +9305,15 @@
           "date": "2026-12-24",
           "checked_at": "2026-12-25",
           "shares": 299820000,
+          "form": "Fund report",
+          "source": "Official fund issuer",
+          "url": "https://neosfunds.com/qqqi/",
+          "date_is_check_only": false
+        },
+        {
+          "date": "2026-12-28",
+          "checked_at": "2026-12-29",
+          "shares": 299500000,
           "form": "Fund report",
           "source": "Official fund issuer",
           "url": "https://neosfunds.com/qqqi/",
