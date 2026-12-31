@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:49:39.545634+00:00",
+  "updated_at": "2026-12-31T23:36:01.106099+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
@@ -1966,6 +1966,15 @@
           "date": "2026-12-31",
           "checked_at": "2026-12-31",
           "shares": 782500000,
+          "form": "Fund snapshot",
+          "source": "Official fund issuer",
+          "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
+          "date_is_check_only": true
+        },
+        {
+          "date": "2026-12-31",
+          "checked_at": "2026-12-31",
+          "shares": 782100000,
           "form": "Fund snapshot",
           "source": "Official fund issuer",
           "url": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
@@ -12286,7 +12295,7 @@
     },
     "TSLY": {
       "ticker": "TSLY",
-      "status": "stale",
+      "status": "fund",
       "history": [
         {
           "date": "2026-10-20",
@@ -12503,7 +12512,7 @@
           "date_is_check_only": false
         }
       ],
-      "reason": "IncompleteRead(491520 bytes read)",
+      "reason": "",
       "type": "fund",
       "source_updated_at": "2026-12-31"
     },
