@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T18:02:59.600490+00:00",
+  "updated_at": "2027-01-01T18:27:23.248784+00:00",
   "provider": "Nasdaq public calendar (unofficial)",
-  "coverage_end": "2027-02-14",
+  "coverage_end": "2027-02-15",
   "source_requests_successful": 0,
   "source_requests_failed": 64,
   "note": "0 source queries successful; 64 unavailable. Last known events retained; verify dates with issuers.",
