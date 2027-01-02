@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T05:54:41.021187+00:00",
+  "updated_at": "2027-01-02T06:07:00.630238+00:00",
   "companies": {
     "IREN": {
       "ticker": "IREN",
       "name": "Iren Ltd",
       "cik": "0001878848",
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2025-10-31",
@@ -33,7 +33,7 @@
         }
       ],
       "yoy_pct": null,
-      "reason": "HTTP Error 401: Unauthorized; backup: External source has no readable shares outstanding"
+      "reason": "SEC reader returned an error page; backup: External source has no readable shares outstanding"
     },
     "KGC": {
       "ticker": "KGC",
@@ -1984,7 +1984,7 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "GLD": {
       "ticker": "GLD",
@@ -2439,11 +2439,11 @@
       "yoy_pct": null,
       "type": "fund",
       "reason": "",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "GDX": {
       "ticker": "GDX",
-      "status": "fund",
+      "status": "stale",
       "history": [
         {
           "shares": 307902500,
@@ -2759,7 +2759,7 @@
           "date_is_check_only": true
         }
       ],
-      "reason": "",
+      "reason": "No explicitly published shares outstanding found",
       "type": "fund",
       "source_updated_at": "2027-01-01"
     },
@@ -2910,7 +2910,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "T": {
       "ticker": "T",
@@ -3486,7 +3486,7 @@
       "ticker": "LTC",
       "name": "Ltc Properties Inc",
       "cik": "0000887905",
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2011-08-01",
@@ -3986,7 +3986,7 @@
         }
       ],
       "yoy_pct": null,
-      "reason": "HTTP Error 401: Unauthorized; backup: External source has no readable shares outstanding"
+      "reason": "SEC reader returned an error page; backup: External source has no readable shares outstanding"
     },
     "SOFI": {
       "ticker": "SOFI",
@@ -5546,7 +5546,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "FINV": {
       "ticker": "FINV",
@@ -6915,7 +6915,7 @@
       "ticker": "OBDC",
       "name": "Blue Owl Capital Corp",
       "cik": "0001655888",
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2022-08-03",
@@ -7063,7 +7063,7 @@
         }
       ],
       "yoy_pct": null,
-      "reason": "HTTP Error 401: Unauthorized; backup: External source has no readable shares outstanding"
+      "reason": "SEC reader returned an error page; backup: External source has no readable shares outstanding"
     },
     "SCHD": {
       "ticker": "SCHD",
@@ -7307,7 +7307,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "YMAX": {
       "ticker": "YMAX",
@@ -7485,7 +7485,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "ULTY": {
       "ticker": "ULTY",
@@ -7726,7 +7726,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "CONY": {
       "ticker": "CONY",
@@ -7859,7 +7859,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "AIYY": {
       "ticker": "AIYY",
@@ -7911,7 +7911,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "F": {
       "ticker": "F",
@@ -9439,7 +9439,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "BRK-B": {
       "ticker": "BRK-B",
@@ -12318,7 +12318,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "TSLY": {
       "ticker": "TSLY",
@@ -12550,7 +12550,7 @@
       ],
       "reason": "",
       "type": "fund",
-      "source_updated_at": "2027-01-01"
+      "source_updated_at": "2027-01-02"
     },
     "O": {
       "ticker": "O",
@@ -13248,7 +13248,7 @@
       "ticker": "AAPL",
       "name": "Apple Inc.",
       "cik": "0000320193",
-      "status": "ok",
+      "status": "stale",
       "history": [
         {
           "date": "2009-06-27",
@@ -13812,7 +13812,7 @@
         }
       ],
       "yoy_pct": -2.13,
-      "reason": "HTTP Error 401: Unauthorized; backup: External source has no readable shares outstanding"
+      "reason": "SEC reader returned an error page; backup: External source has no readable shares outstanding"
     },
     "BA": {
       "ticker": "BA",
